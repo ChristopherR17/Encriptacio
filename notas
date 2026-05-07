@@ -1,0 +1,11 @@
+Generacion de claves:
+cd files
+
+Privada:
+ssh-keygen -t rsa -b 2048 -m PEM -f id_rsa
+
+Esta opcion para la publica:
+openssl rsa -in id_rsa -pubout -out contacte_pubkey.pem
+O esta:
+ssh-keygen -f id_rsa -e -m PEM > contacte_pubkey.pem
+

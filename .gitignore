@@ -1,0 +1,51 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Generated files
+*.generated.dart
+*.g.dart
+*.freezed.dart
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos sensibles / claves RSA
+files/id_rsa
+files/id_rsa.pub
+files/contacte_pubkey.pem
+files/*.pem
+files/*.key
+
+# Archivos generados por la app
+files/*.enc
+files/*_desxifrat.txt
+files/*_desencriptat.txt
+files/*_desencriptado.txt
+
+# Archivos de prueba opcionales
+files/document.txt
+files/encriptar.txt
+
+# Windows build
+windows/flutter/ephemeral/
+
+# Linux build
+linux/flutter/ephemeral/
+
+# macOS build
+macos/Flutter/ephemeral/
